@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fussball-spielplan-kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hordel-Herren
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e03d5b3108841d9ed0101f469c474547b351885416e5abf91a8407f16a0e60d0@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20260927T150000
+DTEND;TZID=Europe/Berlin:20260927T164500
+SUMMARY:ASC 09 Dortmund - DJK TuS Hordel (3:3)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/a
+ sc-09-dortmund-djk-tus-hordel/-/spiel/031FB70SLO000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/asc-09-dortmund-djk-tus-hordel/-/spiel/03
+ 1FB70SLO000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7751acdeddf72de2fd61217e65eb5b3b718697b85d6e25be67955f1e6fdada@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261004T153000
+DTEND;TZID=Europe/Berlin:20261004T171500
+SUMMARY:DJK TuS Hordel - SpVgg Vreden (1:4)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-spvgg-vreden/-/spiel/031FB70RMG000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-spvgg-vreden/-/spiel/031FB
+ 70RMG000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc93afbea5a6c399ae06997e40802ebb6e9ac4171e2771e2e486985d3cf1168@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261011T151500
+DTEND;TZID=Europe/Berlin:20261011T170000
+SUMMARY:SpVgg Horsthausen - DJK TuS Hordel (1:0)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
+ pvgg-horsthausen-djk-tus-hordel/-/spiel/031FB70RFO000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/spvgg-horsthausen-djk-tus-hordel/-/spiel/
+ 031FB70RFO000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:81203f49401839c2dd86a4f8b83d8acbffa4f94f26f58a953f17cfac57173d15@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261018T153000
+DTEND;TZID=Europe/Berlin:20261018T171500
+SUMMARY:DJK TuS Hordel - TSG Sprockhövel (1:1)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-tsg-sprockhoevel/-/spiel/031FB70QNK000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-tsg-sprockhoevel/-/spiel/0
+ 31FB70QNK000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f25450743bc67a6265526d69ece5356c1ff003e97fb3109e2db3036157386e00@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261022T193000
+DTEND;TZID=Europe/Berlin:20261022T211500
+SUMMARY:DJK TuS Hordel - FC Vorwärts Kornharpen (6:0)
+DESCRIPTION:Wettbewerb: Kreispokal\nhttps://www.fussball.de/spiel/djk-tus-h
+ ordel-fc-vorwaerts-kornharpen/-/spiel/031K7660C4000000VS5489BUVVKNMR0J
+URL:https://www.fussball.de/spiel/djk-tus-hordel-fc-vorwaerts-kornharpen/-/
+ spiel/031K7660C4000000VS5489BUVVKNMR0J
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3e8349f91879d9147e53064d1a58ff80498515fc0202f39b293b3c199687c2d7@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261025T150000
+DTEND;TZID=Europe/Berlin:20261025T164500
+SUMMARY:FC Eintracht Rheine - DJK TuS Hordel (3:3)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/f
+ c-eintracht-rheine-djk-tus-hordel/-/spiel/031FB70QD8000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/fc-eintracht-rheine-djk-tus-hordel/-/spie
+ l/031FB70QD8000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:011f92e09a0a1786136f00cec8c807034722906d871db34681fa3dd9d038a92b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261108T153000
+DTEND;TZID=Europe/Berlin:20261108T171500
+SUMMARY:DJK TuS Hordel - Sportverein Schermbeck (0:3)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-sportverein-schermbeck/-/spiel/031FB70PQS000000VS5489BTVUS47
+ 0OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-sportverein-schermbeck/-/s
+ piel/031FB70PQS000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:64800a5f0fc85f79823604223c0d95279878590adab606c7c3273a05e94fbc7f@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261115T150000
+DTEND;TZID=Europe/Berlin:20261115T164500
+SUMMARY:SV Lippstadt - DJK TuS Hordel (1:1)
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
+ v-lippstadt-08-djk-tus-hordel/-/spiel/031FB70PDG000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/sv-lippstadt-08-djk-tus-hordel/-/spiel/03
+ 1FB70PDG000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6d9e3d96e872c1d4aba5f8c9aee2699cb71aac7028910bbcfa1ecc4943ba2f1b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261120T193000
+DTEND;TZID=Europe/Berlin:20261120T211500
+SUMMARY:Concordia Wiemelhausen - DJK TuS Hordel (1:0)
+DESCRIPTION:Wettbewerb: Kreispokal\nhttps://www.fussball.de/spiel/concordia
+ -wiemelhausen-djk-tus-hordel/-/spiel/032JG00OCK000000VS5489BTVU989P58
+URL:https://www.fussball.de/spiel/concordia-wiemelhausen-djk-tus-hordel/-/s
+ piel/032JG00OCK000000VS5489BTVU989P58
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf794c9d835d97d2db1b8d9f799b45f3d8a04b6d55249fb9745cb5b2fe12555@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261129T150000
+DTEND;TZID=Europe/Berlin:20261129T164500
+SUMMARY:[Absetzung] SC RW Maaslingen - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nStatus: Absetzung\nhttps://www.
+ fussball.de/spiel/sc-rw-maaslingen-djk-tus-hordel/-/spiel/031FB70OR0000000
+ VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/sc-rw-maaslingen-djk-tus-hordel/-/spiel/0
+ 31FB70OR0000000VS5489BTVUS470OH
+STATUS:CANCELLED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ad0786ffb4eb3045e87217544ab752ebda5caa7b22159dceb8aad21744b6c779@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261206T153000
+DTEND;TZID=Europe/Berlin:20261206T171500
+SUMMARY:DJK TuS Hordel - TuS Ennepetal
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-tus-ennepetal/-/spiel/031FB70OEO000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-tus-ennepetal/-/spiel/031F
+ B70OEO000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ebceca1c297e1f39a46f685b7ab944c32011f349d91e2be4f6cb85558973202b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20261213T143000
+DTEND;TZID=Europe/Berlin:20261213T161500
+SUMMARY:1. FC Gievenbeck - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/1
+ -fc-gievenbeck-djk-tus-hordel/-/spiel/031FB70OAO000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/1-fc-gievenbeck-djk-tus-hordel/-/spiel/03
+ 1FB70OAO000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ea60a3f11cfdfecce220192dd7a0a2c2cfee43b0d44034608f4445d4be46d249@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270214T150000
+DTEND;TZID=Europe/Berlin:20270214T164500
+SUMMARY:Spvgg. Erkenschwick 1916 - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
+ pvgg-erkenschwick-1916-ev-djk-tus-hordel/-/spiel/031FB71G0K000000VS5489BTV
+ US470OH
+URL:https://www.fussball.de/spiel/spvgg-erkenschwick-1916-ev-djk-tus-hordel
+ /-/spiel/031FB71G0K000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4124d41ebae942a7e07d72584270f7e68b9e6739eda6b47ce97cb226c6578c8d@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270221T153000
+DTEND;TZID=Europe/Berlin:20270221T171500
+SUMMARY:DJK TuS Hordel - SC Westfalia Kinderhaus
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-sc-westfalia-kinderhaus/-/spiel/031FB71FF4000000VS5489BTVUS4
+ 70OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-sc-westfalia-kinderhaus/-/
+ spiel/031FB71FF4000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0f7af6153f1c0dcdf7bc43f790c10d34aa6d9bf0a7161a584beaac14c828bc@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270228T150000
+DTEND;TZID=Europe/Berlin:20270228T164500
+SUMMARY:SC Preußen Münster II - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
+ c-preussen-muenster-ii-djk-tus-hordel/-/spiel/031FB71DT0000000VS5489BTVUS4
+ 70OH
+URL:https://www.fussball.de/spiel/sc-preussen-muenster-ii-djk-tus-hordel/-/
+ spiel/031FB71DT0000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf1ac1558905673d514bdf3acb837ed279f9ec39c4307567f1c2b3abddd92a8@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270307T153000
+DTEND;TZID=Europe/Berlin:20270307T171500
+SUMMARY:DJK TuS Hordel - Victoria Clarholz
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-victoria-clarholz/-/spiel/031FB71D30000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-victoria-clarholz/-/spiel/
+ 031FB71D30000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:82f5281baf78ee8bb7507bdc827018e90e0164737fcfa5b7c5251ca2971bb495@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270314T150000
+DTEND;TZID=Europe/Berlin:20270314T164500
+SUMMARY:DSC Arminia Bielefeld U21 - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ sc-arminia-bielefeld-u21-2-djk-tus-hordel/-/spiel/031FB71BQ4000000VS5489BT
+ VUS470OH
+URL:https://www.fussball.de/spiel/dsc-arminia-bielefeld-u21-2-djk-tus-horde
+ l/-/spiel/031FB71BQ4000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb17a4132c793048ce5848efdededcdbd33b4f8435e6a928cd65970b1d7a76b@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270321T153000
+DTEND;TZID=Europe/Berlin:20270321T171500
+SUMMARY:DJK TuS Hordel - SC Verl II
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-sc-verl-ii/-/spiel/031FB71ANG000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-sc-verl-ii/-/spiel/031FB71
+ ANG000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9e13f270be6abb7cb7756c9f737ef00f3eab7261227b809d81c09f46ab0b78@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270325T190000
+DTEND;TZID=Europe/Berlin:20270325T204500
+SUMMARY:TuS Hiltrup - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/t
+ us-hiltrup-i-djk-tus-hordel/-/spiel/031FB719QG000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/tus-hiltrup-i-djk-tus-hordel/-/spiel/031F
+ B719QG000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e33704368e06e765f9a5f05fdaf3dbb240ea439d9a1dbd6573e33fb0bb545ac1@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261129T181038Z
+DTSTART;TZID=Europe/Berlin:20270329T153000
+DTEND;TZID=Europe/Berlin:20270329T171500
+SUMMARY:DJK TuS Hordel - ASC 09 Dortmund
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-asc-09-dortmund/-/spiel/031FB719K8000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-asc-09-dortmund/-/spiel/03
+ 1FB719K8000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
