@@ -170,23 +170,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ad0786ffb4eb3045e87217544ab752ebda5caa7b22159dceb8aad21744b6c779@fussba
  ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
+DTSTAMP:20261205T055734Z
 DTSTART;TZID=Europe/Berlin:20261206T153000
 DTEND;TZID=Europe/Berlin:20261206T171500
-SUMMARY:DJK TuS Hordel - TuS Ennepetal
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
- jk-tus-hordel-tus-ennepetal/-/spiel/031FB70OEO000000VS5489BTVUS470OH
+SUMMARY:[Absetzung] DJK TuS Hordel - TuS Ennepetal
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nStatus: Absetzung\nhttps://www.
+ fussball.de/spiel/djk-tus-hordel-tus-ennepetal/-/spiel/031FB70OEO000000VS5
+ 489BTVUS470OH
 URL:https://www.fussball.de/spiel/djk-tus-hordel-tus-ennepetal/-/spiel/031F
  B70OEO000000VS5489BTVUS470OH
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ebceca1c297e1f39a46f685b7ab944c32011f349d91e2be4f6cb85558973202b@fussba
  ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
-DTSTART;TZID=Europe/Berlin:20261213T143000
-DTEND;TZID=Europe/Berlin:20261213T161500
+DTSTAMP:20261205T055734Z
+DTSTART;TZID=Europe/Berlin:20261212T133000
+DTEND;TZID=Europe/Berlin:20261212T151500
 SUMMARY:1. FC Gievenbeck - DJK TuS Hordel
 DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/1
  -fc-gievenbeck-djk-tus-hordel/-/spiel/031FB70OAO000000VS5489BTVUS470OH
