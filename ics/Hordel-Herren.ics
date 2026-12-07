@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e03d5b3108841d9ed0101f469c474547b351885416e5abf91a8407f16a0e60d0@fussba
- ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
-DTSTART;TZID=Europe/Berlin:20260927T150000
-DTEND;TZID=Europe/Berlin:20260927T164500
-SUMMARY:ASC 09 Dortmund - DJK TuS Hordel (3:3)
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/a
- sc-09-dortmund-djk-tus-hordel/-/spiel/031FB70SLO000000VS5489BTVUS470OH
-URL:https://www.fussball.de/spiel/asc-09-dortmund-djk-tus-hordel/-/spiel/03
- 1FB70SLO000000VS5489BTVUS470OH
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:2c7751acdeddf72de2fd61217e65eb5b3b718697b85d6e25be67955f1e6fdada@fussba
  ll-spielplan-kalender
 DTSTAMP:20261129T181038Z
@@ -309,6 +295,20 @@ DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
  jk-tus-hordel-asc-09-dortmund/-/spiel/031FB719K8000000VS5489BTVUS470OH
 URL:https://www.fussball.de/spiel/djk-tus-hordel-asc-09-dortmund/-/spiel/03
  1FB719K8000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1e5cab2d93df2310f7349ba44d5f54bdb2f5471571da6bcd12b49d81dede7a96@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261207T061036Z
+DTSTART;TZID=Europe/Berlin:20270404T141500
+DTEND;TZID=Europe/Berlin:20270404T160000
+SUMMARY:SpVgg Vreden - DJK TuS Hordel
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
+ pvgg-vreden-djk-tus-hordel/-/spiel/031FB71814000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/spvgg-vreden-djk-tus-hordel/-/spiel/031FB
+ 71814000000VS5489BTVUS470OH
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
