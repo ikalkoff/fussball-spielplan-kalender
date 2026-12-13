@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2c7751acdeddf72de2fd61217e65eb5b3b718697b85d6e25be67955f1e6fdada@fussba
- ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
-DTSTART;TZID=Europe/Berlin:20261004T153000
-DTEND;TZID=Europe/Berlin:20261004T171500
-SUMMARY:DJK TuS Hordel - SpVgg Vreden (1:4)
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
- jk-tus-hordel-spvgg-vreden/-/spiel/031FB70RMG000000VS5489BTVUS470OH
-URL:https://www.fussball.de/spiel/djk-tus-hordel-spvgg-vreden/-/spiel/031FB
- 70RMG000000VS5489BTVUS470OH
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:9bc93afbea5a6c399ae06997e40802ebb6e9ac4171e2771e2e486985d3cf1168@fussba
  ll-spielplan-kalender
 DTSTAMP:20261129T181038Z
@@ -171,10 +157,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ebceca1c297e1f39a46f685b7ab944c32011f349d91e2be4f6cb85558973202b@fussba
  ll-spielplan-kalender
-DTSTAMP:20261205T055734Z
+DTSTAMP:20261213T070221Z
 DTSTART;TZID=Europe/Berlin:20261212T133000
 DTEND;TZID=Europe/Berlin:20261212T151500
-SUMMARY:1. FC Gievenbeck - DJK TuS Hordel
+SUMMARY:1. FC Gievenbeck - DJK TuS Hordel (2:0)
 DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/1
  -fc-gievenbeck-djk-tus-hordel/-/spiel/031FB70OAO000000VS5489BTVUS470OH
 URL:https://www.fussball.de/spiel/1-fc-gievenbeck-djk-tus-hordel/-/spiel/03
@@ -308,6 +294,20 @@ DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
  70OH
 URL:https://www.fussball.de/spiel/sc-preussen-muenster-ii-djk-tus-hordel/-/
  spiel/031FB71DT0000000VS5489BTVUS470OH
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf1ac1558905673d514bdf3acb837ed279f9ec39c4307567f1c2b3abddd92a8@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261213T070221Z
+DTSTART;TZID=Europe/Berlin:20270307T153000
+DTEND;TZID=Europe/Berlin:20270307T171500
+SUMMARY:DJK TuS Hordel - Victoria Clarholz
+DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
+ jk-tus-hordel-victoria-clarholz/-/spiel/031FB71D30000000VS5489BTVUS470OH
+URL:https://www.fussball.de/spiel/djk-tus-hordel-victoria-clarholz/-/spiel/
+ 031FB71D30000000VS5489BTVUS470OH
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
