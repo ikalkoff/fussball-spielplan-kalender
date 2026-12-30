@@ -253,6 +253,49 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:d711c554c0f352fca4be68b9bbeb1b3a605491db8791495b3f4c11e2a5109875@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261230T055031Z
+DTSTART;TZID=Europe/Berlin:20270114T190000
+DTEND;TZID=Europe/Berlin:20270114T204500
+SUMMARY:DJK TuS Hordel - VfL Kamen
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
+ piel/djk-tus-hordel-vfl-kamen/-/spiel/0335FK8I10000000VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/djk-tus-hordel-vfl-kamen/-/spiel/0335FK8I
+ 10000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:212bf4d8a1b2e2581f059a9c3bffe682c1c33decf318a20bc3f4176417e3b6c2@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261230T055031Z
+DTSTART;TZID=Europe/Berlin:20270130T150000
+DTEND;TZID=Europe/Berlin:20270130T164500
+SUMMARY:DJK TuS Hordel - SG Finnentrop/​Bamenohl
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
+ piel/djk-tus-hordel-sg-finnentrop-bamenohl/-/spiel/0335HVOR1S000000VS5489B
+ TVUE3G84H
+URL:https://www.fussball.de/spiel/djk-tus-hordel-sg-finnentrop-bamenohl/-/s
+ piel/0335HVOR1S000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:637696e51473859af7526ad345312b810cb97877c94c36f10aadfe44003cbcc4@fussba
+ ll-spielplan-kalender
+DTSTAMP:20261230T055031Z
+DTSTART;TZID=Europe/Berlin:20270131T150000
+DTEND;TZID=Europe/Berlin:20270131T164500
+SUMMARY:DJK TuS Hordel - ETB SW Essen
+DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
+ piel/djk-tus-hordel-etb-sw-essen/-/spiel/0335I26LKG000000VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/djk-tus-hordel-etb-sw-essen/-/spiel/0335I
+ 26LKG000000VS5489BTVUE3G84H
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:ea60a3f11cfdfecce220192dd7a0a2c2cfee43b0d44034608f4445d4be46d249@fussba
  ll-spielplan-kalender
 DTSTAMP:20261129T181038Z
@@ -264,50 +307,6 @@ DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
  US470OH
 URL:https://www.fussball.de/spiel/spvgg-erkenschwick-1916-ev-djk-tus-hordel
  /-/spiel/031FB71G0K000000VS5489BTVUS470OH
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:4124d41ebae942a7e07d72584270f7e68b9e6739eda6b47ce97cb226c6578c8d@fussba
- ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
-DTSTART;TZID=Europe/Berlin:20270221T153000
-DTEND;TZID=Europe/Berlin:20270221T171500
-SUMMARY:DJK TuS Hordel - SC Westfalia Kinderhaus
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
- jk-tus-hordel-sc-westfalia-kinderhaus/-/spiel/031FB71FF4000000VS5489BTVUS4
- 70OH
-URL:https://www.fussball.de/spiel/djk-tus-hordel-sc-westfalia-kinderhaus/-/
- spiel/031FB71FF4000000VS5489BTVUS470OH
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:cf0f7af6153f1c0dcdf7bc43f790c10d34aa6d9bf0a7161a584beaac14c828bc@fussba
- ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
-DTSTART;TZID=Europe/Berlin:20270228T150000
-DTEND;TZID=Europe/Berlin:20270228T164500
-SUMMARY:SC Preußen Münster II - DJK TuS Hordel
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
- c-preussen-muenster-ii-djk-tus-hordel/-/spiel/031FB71DT0000000VS5489BTVUS4
- 70OH
-URL:https://www.fussball.de/spiel/sc-preussen-muenster-ii-djk-tus-hordel/-/
- spiel/031FB71DT0000000VS5489BTVUS470OH
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:dcf1ac1558905673d514bdf3acb837ed279f9ec39c4307567f1c2b3abddd92a8@fussba
- ll-spielplan-kalender
-DTSTAMP:20261213T070221Z
-DTSTART;TZID=Europe/Berlin:20270307T153000
-DTEND;TZID=Europe/Berlin:20270307T171500
-SUMMARY:DJK TuS Hordel - Victoria Clarholz
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/d
- jk-tus-hordel-victoria-clarholz/-/spiel/031FB71D30000000VS5489BTVUS470OH
-URL:https://www.fussball.de/spiel/djk-tus-hordel-victoria-clarholz/-/spiel/
- 031FB71D30000000VS5489BTVUS470OH
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
