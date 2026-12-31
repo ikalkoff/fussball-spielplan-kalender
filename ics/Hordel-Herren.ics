@@ -267,46 +267,44 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:212bf4d8a1b2e2581f059a9c3bffe682c1c33decf318a20bc3f4176417e3b6c2@fussba
+UID:3ba8ae61918263ba19f7caccff346dd5219bfc4321562c31eb838a5b6975bd27@fussba
  ll-spielplan-kalender
-DTSTAMP:20261230T055031Z
-DTSTART;TZID=Europe/Berlin:20270130T150000
-DTEND;TZID=Europe/Berlin:20270130T164500
-SUMMARY:DJK TuS Hordel - SG Finnentrop/​Bamenohl
-DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
- piel/djk-tus-hordel-sg-finnentrop-bamenohl/-/spiel/0335HVOR1S000000VS5489B
- TVUE3G84H
-URL:https://www.fussball.de/spiel/djk-tus-hordel-sg-finnentrop-bamenohl/-/s
- piel/0335HVOR1S000000VS5489BTVUE3G84H
+DTSTAMP:20261231T125652Z
+DTSTART;TZID=Europe/Berlin:20270116T133000
+DTEND;TZID=Europe/Berlin:20270116T151500
+SUMMARY:DJK TuS Hordel - BW Dingden
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/djk-t
+ us-hordel-bw-dingden/-/spiel/03355SL2LS000000VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/djk-tus-hordel-bw-dingden/-/spiel/03355SL
+ 2LS000000VS5489BTVUE3G84H
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:637696e51473859af7526ad345312b810cb97877c94c36f10aadfe44003cbcc4@fussba
+UID:4cdb4b6997cd2c9a70b496318f26426d3c953377f64bba8aa8a1029b9c39976d@fussba
  ll-spielplan-kalender
-DTSTAMP:20261230T055031Z
-DTSTART;TZID=Europe/Berlin:20270131T150000
-DTEND;TZID=Europe/Berlin:20270131T164500
-SUMMARY:DJK TuS Hordel - ETB SW Essen
-DESCRIPTION:Wettbewerb: Kreisfreundschaftsspiele\nhttps://www.fussball.de/s
- piel/djk-tus-hordel-etb-sw-essen/-/spiel/0335I26LKG000000VS5489BTVUE3G84H
-URL:https://www.fussball.de/spiel/djk-tus-hordel-etb-sw-essen/-/spiel/0335I
- 26LKG000000VS5489BTVUE3G84H
+DTSTAMP:20261231T125652Z
+DTSTART;TZID=Europe/Berlin:20270116T150000
+DTEND;TZID=Europe/Berlin:20270116T164500
+SUMMARY:DJK TuS Hordel - Wuppertaler SV
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/djk-t
+ us-hordel-wuppertaler-sv/-/spiel/03355SL2MK000000VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/djk-tus-hordel-wuppertaler-sv/-/spiel/033
+ 55SL2MK000000VS5489BTVUE3G84H
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ea60a3f11cfdfecce220192dd7a0a2c2cfee43b0d44034608f4445d4be46d249@fussba
+UID:f425e3677d7a1742c6771e4415d2af12a95900a6927a1c346a081f201f5e40b2@fussba
  ll-spielplan-kalender
-DTSTAMP:20261129T181038Z
-DTSTART;TZID=Europe/Berlin:20270214T150000
-DTEND;TZID=Europe/Berlin:20270214T164500
-SUMMARY:Spvgg. Erkenschwick 1916 - DJK TuS Hordel
-DESCRIPTION:Wettbewerb: Oberliga Westfalen\nhttps://www.fussball.de/spiel/s
- pvgg-erkenschwick-1916-ev-djk-tus-hordel/-/spiel/031FB71G0K000000VS5489BTV
- US470OH
-URL:https://www.fussball.de/spiel/spvgg-erkenschwick-1916-ev-djk-tus-hordel
- /-/spiel/031FB71G0K000000VS5489BTVUS470OH
+DTSTAMP:20261231T125652Z
+DTSTART;TZID=Europe/Berlin:20270116T163000
+DTEND;TZID=Europe/Berlin:20270116T181500
+SUMMARY:DJK TuS Hordel - VfL Bochum 1848 II (U23)
+DESCRIPTION:Wettbewerb: Vereinsturnier\nhttps://www.fussball.de/spiel/djk-t
+ us-hordel-vfl-bochum-1848-ii-u23/-/spiel/03355SL2JO000000VS5489BTVUE3G84H
+URL:https://www.fussball.de/spiel/djk-tus-hordel-vfl-bochum-1848-ii-u23/-/s
+ piel/03355SL2JO000000VS5489BTVUE3G84H
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
